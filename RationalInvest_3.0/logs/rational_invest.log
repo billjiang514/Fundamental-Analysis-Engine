@@ -1,0 +1,407 @@
+2025-12-24 14:04:52,857 - RationalInvest - INFO - RationalInvest 启动 (算法版本: v1.1)
+2025-12-24 14:04:56,175 - RationalInvest - INFO - 初始化存储系统...
+2025-12-24 14:04:56,175 - storage.storage_manager - INFO - 数据库已初始化: C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\storage\rational_invest.db
+2025-12-24 14:04:56,175 - RationalInvest - INFO - 数据库统计: 0 个股票, 0 条原始数据
+2025-12-24 14:04:56,200 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-24 14:04:56,352 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-24 14:04:56,968 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-24 14:04:56,968 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-24 14:04:56,968 - RationalInvest - INFO -   FMP: ✗ 未配置
+2025-12-24 14:04:56,968 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-24 14:04:56,968 - RationalInvest - INFO -   FRED: ✗ 未配置
+2025-12-24 14:04:56,968 - RationalInvest - WARNING - FMP API Key 未配置，进入配置向导
+2025-12-24 14:04:56,968 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-24 14:04:56,968 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-24 14:04:57,047 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-24 14:04:57,047 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-24 14:04:57,047 - RationalInvest - INFO -   FMP: ✗ 未配置
+2025-12-24 14:04:57,051 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-24 14:04:57,051 - RationalInvest - INFO -   FRED: ✗ 未配置
+2025-12-24 14:05:12,758 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-24 14:05:12,758 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-24 14:05:12,838 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-24 14:05:12,838 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-24 14:05:12,838 - RationalInvest - INFO -   FMP: ✗ 未配置
+2025-12-24 14:05:12,838 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-24 14:05:12,838 - RationalInvest - INFO -   FRED: ✗ 未配置
+2025-12-24 14:05:12,838 - RationalInvest - ERROR - FMP API Key 必须配置才能使用
+2025-12-24 14:10:51,290 - RationalInvest - INFO - RationalInvest 启动 (算法版本: v1.1)
+2025-12-24 14:10:51,686 - RationalInvest - INFO - 初始化存储系统...
+2025-12-24 14:10:51,686 - storage.storage_manager - INFO - 数据库已初始化: C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\storage\rational_invest.db
+2025-12-24 14:10:51,686 - RationalInvest - INFO - 数据库统计: 0 个股票, 0 条原始数据
+2025-12-24 14:10:51,686 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-24 14:10:51,750 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-24 14:10:51,881 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-24 14:10:51,883 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-24 14:10:51,883 - RationalInvest - INFO -   FMP: ✗ 未配置
+2025-12-24 14:10:51,883 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-24 14:10:51,883 - RationalInvest - INFO -   FRED: ✗ 未配置
+2025-12-24 14:10:51,883 - RationalInvest - WARNING - FMP API Key 未配置，进入配置向导
+2025-12-24 14:10:51,883 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-24 14:10:51,883 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-24 14:10:51,955 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-24 14:10:51,955 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-24 14:10:51,955 - RationalInvest - INFO -   FMP: ✗ 未配置
+2025-12-24 14:10:51,955 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-24 14:10:51,955 - RationalInvest - INFO -   FRED: ✗ 未配置
+2025-12-24 14:17:10,812 - utils.crypto - INFO - 凭证已存储到系统凭证管理器: FMP
+2025-12-24 14:17:50,741 - RationalInvest - INFO - RationalInvest 启动 (算法版本: v1.1)
+2025-12-24 14:17:51,135 - RationalInvest - INFO - 初始化存储系统...
+2025-12-24 14:17:51,135 - storage.storage_manager - INFO - 数据库已初始化: C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\storage\rational_invest.db
+2025-12-24 14:17:51,135 - RationalInvest - INFO - 数据库统计: 0 个股票, 0 条原始数据
+2025-12-24 14:17:51,135 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-24 14:17:51,197 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-24 14:17:51,372 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-24 14:17:51,372 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-24 14:17:51,374 - RationalInvest - INFO -   FMP: ✓ 已配置
+2025-12-24 14:17:51,374 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-24 14:17:51,374 - RationalInvest - INFO -   FRED: ✗ 未配置
+2025-12-24 14:17:51,611 - RationalInvest - INFO - 启动图形界面...
+2025-12-24 14:17:55,416 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-24 14:17:55,496 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-24 14:17:55,496 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-24 14:17:55,710 - RationalInvest - INFO - 主窗口已启动
+2025-12-24 14:27:13,298 - RationalInvest - INFO - RationalInvest 启动 (算法版本: v1.1)
+2025-12-24 14:27:13,694 - RationalInvest - INFO - 初始化存储系统...
+2025-12-24 14:27:13,694 - storage.storage_manager - INFO - 数据库已初始化: C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\storage\rational_invest.db
+2025-12-24 14:27:13,694 - RationalInvest - INFO - 数据库统计: 0 个股票, 0 条原始数据
+2025-12-24 14:27:13,694 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-24 14:27:13,763 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-24 14:27:13,939 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-24 14:27:13,939 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-24 14:27:13,943 - RationalInvest - INFO -   FMP: ✓ 已配置
+2025-12-24 14:27:13,943 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-24 14:27:13,943 - RationalInvest - INFO -   FRED: ✗ 未配置
+2025-12-24 14:27:13,957 - RationalInvest - INFO - 启动图形界面...
+2025-12-24 14:27:14,550 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-24 14:27:14,622 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-24 14:27:14,622 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-24 14:27:14,838 - RationalInvest - INFO - 主窗口已启动
+2025-12-24 14:27:58,128 - utils.crypto - INFO - 凭证已存储到系统凭证管理器: FMP
+2025-12-24 14:27:58,128 - utils.crypto - ERROR - 删除凭证失败: RationalInvest_CLAUDE
+2025-12-24 14:27:58,128 - utils.crypto - INFO - 本地加密凭证已删除: CLAUDE
+2025-12-24 14:27:58,128 - utils.crypto - INFO - 凭证已存储到系统凭证管理器: FRED
+2025-12-24 14:31:23,963 - RationalInvest - INFO - RationalInvest 启动 (算法版本: v1.1)
+2025-12-24 14:31:24,357 - RationalInvest - INFO - 初始化存储系统...
+2025-12-24 14:31:24,357 - storage.storage_manager - INFO - 数据库已初始化: C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\storage\rational_invest.db
+2025-12-24 14:31:24,357 - RationalInvest - INFO - 数据库统计: 0 个股票, 0 条原始数据
+2025-12-24 14:31:24,357 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-24 14:31:24,420 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-24 14:31:24,594 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-24 14:31:24,594 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-24 14:31:24,610 - RationalInvest - INFO -   FMP: ✓ 已配置
+2025-12-24 14:31:24,610 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-24 14:31:24,610 - RationalInvest - INFO -   FRED: ✓ 已配置
+2025-12-24 14:31:30,974 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-24 14:31:31,053 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-24 14:31:31,053 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-24 14:32:19,296 - RationalInvest - INFO - RationalInvest 启动 (算法版本: v1.1)
+2025-12-24 14:32:19,691 - RationalInvest - INFO - 初始化存储系统...
+2025-12-24 14:32:19,701 - storage.storage_manager - INFO - 迁移数据库架构: v0 -> v1
+2025-12-24 14:32:19,701 - storage.storage_manager - INFO - 数据库已初始化: C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\storage\rational_invest.db
+2025-12-24 14:32:19,707 - RationalInvest - INFO - 数据库统计: 0 个股票, 0 条原始数据
+2025-12-24 14:32:19,707 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-24 14:32:19,771 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-24 14:32:19,866 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-24 14:32:19,866 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-24 14:32:19,877 - RationalInvest - INFO -   FMP: ✓ 已配置
+2025-12-24 14:32:19,877 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-24 14:32:19,877 - RationalInvest - INFO -   FRED: ✓ 已配置
+2025-12-24 14:32:19,882 - RationalInvest - INFO - 启动图形界面...
+2025-12-24 14:32:20,459 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-24 14:32:20,532 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-24 14:32:20,533 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-24 14:32:20,749 - RationalInvest - INFO - 主窗口已启动
+2025-12-24 14:32:51,665 - utils.crypto - INFO - 凭证已存储到系统凭证管理器: FMP
+2025-12-24 14:32:51,671 - utils.crypto - ERROR - 删除凭证失败: RationalInvest_CLAUDE
+2025-12-24 14:32:51,671 - utils.crypto - INFO - 本地加密凭证已删除: CLAUDE
+2025-12-24 14:32:51,671 - utils.crypto - INFO - 凭证已存储到系统凭证管理器: FRED
+2025-12-24 14:33:09,036 - data.fmp_client - WARNING - FMP 请求失败 (尝试 1/3): HTTP 403: {
+  "Error Message": "Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing"
+}
+2025-12-24 14:33:10,370 - data.fmp_client - WARNING - FMP 请求失败 (尝试 2/3): HTTP 403: {
+  "Error Message": "Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing"
+}
+2025-12-24 14:33:13,492 - data.fmp_client - WARNING - FMP 请求失败 (尝试 3/3): HTTP 403: {
+  "Error Message": "Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing"
+}
+2025-12-24 14:33:13,492 - data.fmp_client - WARNING - 端点获取失败: profile - HTTP 403: {
+  "Error Message": "Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing"
+}
+2025-12-25 09:24:53,601 - RationalInvest - INFO - RationalInvest 启动 (算法版本: v1.1)
+2025-12-25 09:24:56,548 - RationalInvest - INFO - 初始化存储系统...
+2025-12-25 09:24:56,564 - storage.storage_manager - INFO - 数据库已初始化: C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\storage\rational_invest.db
+2025-12-25 09:24:56,564 - RationalInvest - INFO - 数据库统计: 0 个股票, 0 条原始数据
+2025-12-25 09:24:56,564 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-25 09:24:56,691 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 09:24:57,278 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 09:24:57,278 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 09:24:57,278 - RationalInvest - INFO -   FMP: ✓ 已配置
+2025-12-25 09:24:57,278 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-25 09:24:57,278 - RationalInvest - INFO -   FRED: ✓ 已配置
+2025-12-25 09:24:57,458 - RationalInvest - INFO - 启动图形界面...
+2025-12-25 09:25:02,032 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 09:25:02,111 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 09:25:02,111 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 09:25:02,188 - RationalInvest - INFO - 主窗口已启动
+2025-12-25 09:25:11,814 - data.fmp_client - ERROR - 【FMP 接口限制】
+
+FMP 政策限制：该接口 (v3) 仅限老用户使用。
+请通过 config.py 升级至 v4 接口。
+原始错误: {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+
+解决方案:
+1. 升级 FMP 订阅计划
+2. 或跳过此端点 (profile)
+2025-12-25 09:35:22,827 - data.fmp_client - ERROR - 【FMP 接口限制】
+
+FMP 政策限制：该接口 (v3) 仅限老用户使用。
+请通过 config.py 升级至 v4 接口。
+原始错误: {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+
+解决方案:
+1. 升级 FMP 订阅计划
+2. 或跳过此端点 (profile)
+2025-12-25 09:37:27,252 - RationalInvest - INFO - RationalInvest 启动 (算法版本: v1.1)
+2025-12-25 09:37:27,642 - RationalInvest - INFO - 初始化存储系统...
+2025-12-25 09:37:27,650 - storage.storage_manager - INFO - 迁移数据库架构: v0 -> v1
+2025-12-25 09:37:27,650 - storage.storage_manager - INFO - 数据库已初始化: C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\storage\rational_invest.db
+2025-12-25 09:37:27,650 - RationalInvest - INFO - 数据库统计: 0 个股票, 0 条原始数据
+2025-12-25 09:37:27,650 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-25 09:37:27,713 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 09:37:27,824 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 09:37:27,824 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 09:37:27,824 - RationalInvest - INFO -   FMP: ✓ 已配置
+2025-12-25 09:37:27,824 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-25 09:37:27,824 - RationalInvest - INFO -   FRED: ✓ 已配置
+2025-12-25 09:37:27,839 - RationalInvest - INFO - 启动图形界面...
+2025-12-25 09:37:29,000 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 09:37:29,070 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 09:37:29,070 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 09:37:29,277 - RationalInvest - INFO - 主窗口已启动
+2025-12-25 09:37:36,672 - data.fmp_client - ERROR - 【FMP 接口限制】
+
+FMP 政策限制：该接口 (v3) 仅限老用户使用。
+请通过 config.py 升级至 v4 接口。
+原始错误: {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+
+解决方案:
+1. 升级 FMP 订阅计划
+2. 或跳过此端点 (profile)
+2025-12-25 09:39:19,381 - RationalInvest - INFO - RationalInvest 启动 (算法版本: v1.1)
+2025-12-25 09:39:19,780 - RationalInvest - INFO - 初始化存储系统...
+2025-12-25 09:39:19,799 - storage.storage_manager - INFO - 迁移数据库架构: v0 -> v1
+2025-12-25 09:39:19,799 - storage.storage_manager - INFO - 数据库已初始化: C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\storage\rational_invest.db
+2025-12-25 09:39:19,799 - RationalInvest - INFO - 数据库统计: 0 个股票, 0 条原始数据
+2025-12-25 09:39:19,799 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-25 09:39:19,871 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 09:39:19,967 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 09:39:19,967 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 09:39:19,967 - RationalInvest - INFO -   FMP: ✓ 已配置
+2025-12-25 09:39:19,967 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-25 09:39:19,967 - RationalInvest - INFO -   FRED: ✓ 已配置
+2025-12-25 09:39:19,982 - RationalInvest - INFO - 启动图形界面...
+2025-12-25 09:39:20,574 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 09:39:20,643 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 09:39:20,643 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 09:39:20,848 - RationalInvest - INFO - 主窗口已启动
+2025-12-25 09:39:25,429 - data.fmp_client - ERROR - 【FMP 接口限制】
+
+FMP 政策限制：该接口 (v3) 仅限老用户使用。
+请通过 config.py 升级至 v4 接口。
+原始错误: {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+
+解决方案:
+1. 升级 FMP 订阅计划
+2. 或跳过此端点 (profile)
+2025-12-25 09:41:02,564 - RationalInvest - INFO - RationalInvest 启动 (算法版本: v1.1)
+2025-12-25 09:41:02,994 - RationalInvest - INFO - 初始化存储系统...
+2025-12-25 09:41:03,009 - storage.storage_manager - INFO - 数据库已初始化: C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\storage\rational_invest.db
+2025-12-25 09:41:03,009 - RationalInvest - INFO - 数据库统计: 0 个股票, 0 条原始数据
+2025-12-25 09:41:03,009 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-25 09:41:03,065 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 09:41:03,172 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 09:41:03,172 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 09:41:03,183 - RationalInvest - INFO -   FMP: ✓ 已配置
+2025-12-25 09:41:03,184 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-25 09:41:03,184 - RationalInvest - INFO -   FRED: ✓ 已配置
+2025-12-25 09:41:03,202 - RationalInvest - INFO - 启动图形界面...
+2025-12-25 09:41:03,814 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 09:41:03,880 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 09:41:03,880 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 09:41:04,106 - RationalInvest - INFO - 主窗口已启动
+2025-12-25 09:41:08,258 - data.fmp_client - ERROR - 【FMP 接口限制】
+
+FMP 政策限制：该接口 (v3) 仅限老用户使用。
+请通过 config.py 升级至 v4 接口。
+原始错误: {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+
+解决方案:
+1. 升级 FMP 订阅计划
+2. 或跳过此端点 (profile)
+2025-12-25 09:58:24,969 - RationalInvest - INFO - RationalInvest 启动 (算法版本: v1.1)
+2025-12-25 09:58:25,357 - RationalInvest - INFO - 初始化存储系统...
+2025-12-25 09:58:25,373 - storage.storage_manager - INFO - 迁移数据库架构: v0 -> v1
+2025-12-25 09:58:25,373 - storage.storage_manager - INFO - 数据库已初始化: C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\storage\rational_invest.db
+2025-12-25 09:58:25,373 - RationalInvest - INFO - 数据库统计: 0 个股票, 0 条原始数据
+2025-12-25 09:58:25,373 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-25 09:58:25,441 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 09:58:25,626 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 09:58:25,626 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 09:58:25,626 - RationalInvest - INFO -   FMP: ✓ 已配置
+2025-12-25 09:58:25,626 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-25 09:58:25,626 - RationalInvest - INFO -   FRED: ✓ 已配置
+2025-12-25 09:58:25,642 - RationalInvest - INFO - 启动图形界面...
+2025-12-25 09:58:26,235 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 09:58:26,309 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 09:58:26,309 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 09:58:26,526 - RationalInvest - INFO - 主窗口已启动
+2025-12-25 09:58:32,816 - data.fmp_client - ERROR - 【FMP 接口限制】
+
+FMP 政策限制：该接口 (v3) 仅限老用户使用。
+请通过 config.py 升级至 v4 接口。
+原始错误: {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+
+解决方案:
+1. 升级 FMP 订阅计划
+2. 或跳过此端点 (profile)
+2025-12-25 10:08:51,662 - RationalInvest - INFO - RationalInvest 启动 (算法版本: v1.1)
+2025-12-25 10:08:52,072 - RationalInvest - INFO - 初始化存储系统...
+2025-12-25 10:08:52,090 - storage.storage_manager - INFO - 迁移数据库架构: v0 -> v1
+2025-12-25 10:08:52,092 - storage.storage_manager - INFO - 数据库已初始化: C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\storage\rational_invest.db
+2025-12-25 10:08:52,093 - RationalInvest - INFO - 数据库统计: 0 个股票, 0 条原始数据
+2025-12-25 10:08:52,095 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-25 10:08:52,160 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 10:08:52,331 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 10:08:52,331 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 10:08:52,334 - RationalInvest - INFO -   FMP: ✓ 已配置
+2025-12-25 10:08:52,334 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-25 10:08:52,334 - RationalInvest - INFO -   FRED: ✓ 已配置
+2025-12-25 10:08:52,351 - RationalInvest - INFO - 启动图形界面...
+2025-12-25 10:08:52,901 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 10:08:52,971 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 10:08:52,972 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 10:08:53,173 - RationalInvest - INFO - 主窗口已启动
+2025-12-25 10:09:18,024 - RationalInvest - INFO - RationalInvest 启动 (算法版本: v1.1)
+2025-12-25 10:09:18,412 - RationalInvest - INFO - 初始化存储系统...
+2025-12-25 10:09:18,421 - storage.storage_manager - INFO - 迁移数据库架构: v0 -> v1
+2025-12-25 10:09:18,423 - storage.storage_manager - INFO - 数据库已初始化: C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\storage\rational_invest.db
+2025-12-25 10:09:18,425 - RationalInvest - INFO - 数据库统计: 0 个股票, 0 条原始数据
+2025-12-25 10:09:18,426 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-25 10:09:18,491 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 10:09:18,593 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 10:09:18,594 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 10:09:18,597 - RationalInvest - INFO -   FMP: ✓ 已配置
+2025-12-25 10:09:18,597 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-25 10:09:18,597 - RationalInvest - INFO -   FRED: ✓ 已配置
+2025-12-25 10:09:18,613 - RationalInvest - INFO - 启动图形界面...
+2025-12-25 10:09:19,188 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 10:09:19,259 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 10:09:19,260 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 10:09:19,459 - RationalInvest - INFO - 主窗口已启动
+2025-12-25 10:21:51,398 - RationalInvest - INFO - RationalInvest 启动 (算法版本: v1.1)
+2025-12-25 10:21:51,800 - RationalInvest - INFO - 初始化存储系统...
+2025-12-25 10:21:51,819 - storage.storage_manager - INFO - 迁移数据库架构: v0 -> v1
+2025-12-25 10:21:51,821 - storage.storage_manager - INFO - 数据库已初始化: C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\storage\rational_invest.db
+2025-12-25 10:21:51,823 - RationalInvest - INFO - 数据库统计: 0 个股票, 0 条原始数据
+2025-12-25 10:21:51,824 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-25 10:21:51,889 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 10:21:52,069 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 10:21:52,069 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 10:21:52,073 - RationalInvest - INFO -   FMP: ✓ 已配置
+2025-12-25 10:21:52,073 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-25 10:21:52,073 - RationalInvest - INFO -   FRED: ✓ 已配置
+2025-12-25 10:21:52,088 - RationalInvest - INFO - 启动图形界面...
+2025-12-25 10:21:52,643 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 10:21:52,716 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 10:21:52,716 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 10:21:52,925 - RationalInvest - INFO - 主窗口已启动
+2025-12-25 10:21:55,901 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 10:21:55,979 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 10:21:55,979 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 10:21:55,980 - data.fmp_client - WARNING - [AI] Claude API 未配置，自动跳过 AI 深度分析阶段
+2025-12-25 10:21:57,526 - data.fmp_client - WARNING - 端点失败 [profile]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:21:57,852 - data.fmp_client - WARNING - 端点失败 [quote]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:21:58,174 - data.fmp_client - WARNING - 端点失败 [income-statement_annual]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:21:58,496 - data.fmp_client - WARNING - 端点失败 [balance-sheet-statement_annual]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:21:58,819 - data.fmp_client - WARNING - 端点失败 [cash-flow-statement_annual]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:21:59,143 - data.fmp_client - WARNING - 端点失败 [ratios_annual]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:21:59,477 - data.fmp_client - WARNING - 端点失败 [key-metrics_annual]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:21:59,800 - data.fmp_client - WARNING - 端点失败 [income-statement_quarter]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:22:00,130 - data.fmp_client - WARNING - 端点失败 [insider-trading]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:22:00,131 - data.fmp_client - INFO - Profile fallback: OXY
+2025-12-25 10:22:00,132 - data.fmp_client - ERROR - 无法获取价格: OXY
+2025-12-25 10:23:46,788 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 10:23:46,870 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 10:23:46,870 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 10:23:46,870 - data.fmp_client - WARNING - [AI] Claude API 未配置，自动跳过 AI 深度分析阶段
+2025-12-25 10:23:48,282 - data.fmp_client - WARNING - 端点失败 [profile]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:23:48,617 - data.fmp_client - WARNING - 端点失败 [quote]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:23:48,954 - data.fmp_client - WARNING - 端点失败 [income-statement_annual]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:23:49,289 - data.fmp_client - WARNING - 端点失败 [balance-sheet-statement_annual]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:23:50,015 - data.fmp_client - WARNING - 端点失败 [cash-flow-statement_annual]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:23:50,354 - data.fmp_client - WARNING - 端点失败 [ratios_annual]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:23:50,692 - data.fmp_client - WARNING - 端点失败 [key-metrics_annual]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:23:51,024 - data.fmp_client - WARNING - 端点失败 [income-statement_quarter]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:23:51,361 - data.fmp_client - WARNING - 端点失败 [insider-trading]: LEGACY_ENDPOINT - {'Error Message': 'Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing'}
+2025-12-25 10:23:51,362 - data.fmp_client - INFO - Profile fallback: AAPL
+2025-12-25 10:23:51,363 - data.fmp_client - ERROR - 无法获取价格: AAPL
+2025-12-25 10:31:19,518 - RationalInvest - INFO - RationalInvest 启动 (算法版本: v1.1)
+2025-12-25 10:31:19,940 - RationalInvest - INFO - 初始化存储系统...
+2025-12-25 10:31:19,950 - storage.storage_manager - INFO - 迁移数据库架构: v0 -> v1
+2025-12-25 10:31:19,953 - storage.storage_manager - INFO - 数据库已初始化: C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\storage\rational_invest.db
+2025-12-25 10:31:19,955 - RationalInvest - INFO - 数据库统计: 0 个股票, 0 条原始数据
+2025-12-25 10:31:19,956 - RationalInvest - INFO - 检查 API Key 配置...
+2025-12-25 10:31:20,022 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 10:31:20,199 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 10:31:20,199 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 10:31:20,202 - RationalInvest - INFO -   FMP: ✓ 已配置
+2025-12-25 10:31:20,202 - RationalInvest - INFO -   CLAUDE: ✗ 未配置
+2025-12-25 10:31:20,203 - RationalInvest - INFO -   FRED: ✓ 已配置
+2025-12-25 10:31:20,219 - RationalInvest - INFO - 启动图形界面...
+2025-12-25 10:31:20,773 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 10:31:20,846 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 10:31:20,846 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 10:31:21,046 - RationalInvest - INFO - 主窗口已启动
+2025-12-25 10:31:24,844 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 10:31:24,923 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 10:31:24,923 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 10:31:24,924 - data.fmp_client - WARNING - [AI Skip] 无 Key，跳过分析
+2025-12-25 10:31:26,517 - data.fmp_client - WARNING - [AAPL] profile 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:31:26,865 - data.fmp_client - WARNING - [AAPL] quote 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:31:27,198 - data.fmp_client - WARNING - [AAPL] income-statement_annual 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:31:27,536 - data.fmp_client - WARNING - [AAPL] balance-sheet-statement_annual 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:31:27,963 - data.fmp_client - WARNING - [AAPL] cash-flow-statement_annual 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:31:28,379 - data.fmp_client - WARNING - [AAPL] ratios_annual 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:31:28,826 - data.fmp_client - WARNING - [AAPL] key-metrics_annual 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:31:29,413 - data.fmp_client - WARNING - [AAPL] income-statement_quarter 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:31:29,750 - data.fmp_client - WARNING - [AAPL] insider-trading 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:31:29,751 - data.fmp_client - INFO - [AAPL] Profile 使用默认值
+2025-12-25 10:36:14,653 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 10:36:14,754 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 10:36:14,755 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 10:36:14,755 - data.fmp_client - WARNING - [AI Skip] 无 Key，跳过分析
+2025-12-25 10:36:16,338 - data.fmp_client - WARNING - [AAPL] profile 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:36:16,671 - data.fmp_client - WARNING - [AAPL] quote 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:36:17,013 - data.fmp_client - WARNING - [AAPL] income-statement_annual 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:36:17,348 - data.fmp_client - WARNING - [AAPL] balance-sheet-statement_annual 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:36:17,683 - data.fmp_client - WARNING - [AAPL] cash-flow-statement_annual 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:36:18,017 - data.fmp_client - WARNING - [AAPL] ratios_annual 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:36:18,362 - data.fmp_client - WARNING - [AAPL] key-metrics_annual 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:36:18,695 - data.fmp_client - WARNING - [AAPL] income-statement_quarter 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:36:19,079 - data.fmp_client - WARNING - [AAPL] insider-trading 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 10:36:19,079 - data.fmp_client - INFO - [AAPL] Profile 使用默认值
+2025-12-25 12:57:37,278 - utils.crypto - INFO - Keyring 后端已激活: WinVaultKeyring
+2025-12-25 12:57:37,385 - utils.crypto - INFO - Fernet 加密后端已激活
+2025-12-25 12:57:37,385 - utils.crypto - INFO - 使用 Keyring 作为主凭证后端
+2025-12-25 12:57:37,387 - data.fmp_client - WARNING - [AI Skip] 无 Key，跳过分析
+2025-12-25 12:57:38,720 - data.fmp_client - WARNING - [AAPL] profile 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 12:57:39,057 - data.fmp_client - WARNING - [AAPL] quote 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 12:57:39,391 - data.fmp_client - WARNING - [AAPL] income-statement_annual 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 12:57:39,850 - data.fmp_client - WARNING - [AAPL] balance-sheet-statement_annual 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 12:57:40,294 - data.fmp_client - WARNING - [AAPL] cash-flow-statement_annual 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 12:57:40,850 - data.fmp_client - WARNING - [AAPL] ratios_annual 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 12:57:41,185 - data.fmp_client - WARNING - [AAPL] key-metrics_annual 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 12:57:41,565 - data.fmp_client - WARNING - [AAPL] income-statement_quarter 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 12:57:41,898 - data.fmp_client - WARNING - [AAPL] insider-trading 失败: FORBIDDEN - Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is only available for legacy users who have valid subscriptions prior August 31, 2025. Please visit our subscription page to upgrade your plan or contact us at https://site.financialmodelingprep.com/developer/docs/pricing
+2025-12-25 12:57:41,898 - data.fmp_client - INFO - [AAPL] Profile 使用默认值

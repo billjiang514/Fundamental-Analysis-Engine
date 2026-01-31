@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\ui\main_window.py", line 766, in _on_analyze
+    from data.fmp_client import DataFetchWorker
+  File "C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\data\__init__.py", line 5, in <module>
+    from .fmp_client import (
+ImportError: cannot import name 'EndpointType' from 'data.fmp_client' (C:\Users\uuz\Downloads\rational_invest_step1.tar\rational_invest_step1\data\fmp_client.py)
